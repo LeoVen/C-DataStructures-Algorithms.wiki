@@ -1,7 +1,7 @@
-Welcome to the C-Data-Structures wiki!
+Welcome to the C-DataStructures-Algorithms wiki!
 
-C-Data-Structures is a project for implementing data structures purely in C.
+C-DataStructures-Algorithms is a project for implementing data structures purely in C.
 
-[Current state of C-Data-Structures project](https://github.com/LeoVen/C-Data-Structures/blob/master/C-Data-Structures/README.md)
+[Current state of C-DataStructures-Algorithms project](https://github.com/LeoVen/C-Data-Structures/blob/master/C-Data-Structures/README.md)
 
-[Current state of C-Data-Structures documentation](https://github.com/LeoVen/C-Data-Structures/blob/master/C-Data-Structures/README.md)
+[Current state of C-DataStructures-Algorithms documentation](https://github.com/LeoVen/C-Data-Structures/blob/master/C-Data-Structures/README.md)
